@@ -1,0 +1,9 @@
+﻿  pch.cpp
+  AssemblyInfo.cpp
+  ConexionESP32.cpp
+  Generando código...
+  .NETFramework,Version=v4.8.AssemblyAttributes.cpp
+  AssemblyInfo.obj : se encontró un módulo MSIL; vinculación incremental deshabilitada para MSIL; ejecutando vínculo completo
+  ConexionESP32.vcxproj -> C:\Users\RODRIGO\Desktop\PERSONAL\Proyectos Personales\CercaProyectos\BTxESP32\x64\Debug\ConexionESP32.exe
+  "pwsh.exe" no se reconoce como un comando interno o externo,
+  programa o archivo por lotes ejecutable.
